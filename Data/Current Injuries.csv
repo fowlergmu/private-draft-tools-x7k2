@@ -1,12 +1,11 @@
 name,pos,status,injury,updated,source,provider,notes
-Jahmyr Gibbs,RB,Monitor,ankle,2026-12-21,https://www.fantasypros.com/nfl/players/injuries.php,FantasyPros Injury Report,FantasyPros lists Jahmyr Gibbs as Monitor. Practice reports: Limit / Limit / Limit. Listed probability of playing: 100%.
+Jahmyr Gibbs,RB,Questionable,Hip,2026-12-29,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Jahmyr Gibbs as Questionable.
 Puka Nacua,WR,IR,Knee - MCL,2026-12-14,https://bsky.app/profile/insidenflnews.bsky.social/post/3n2r56srbbs2k,Sleeper + NFL Daily News,"‼️ McVay: Puka Nacua will miss ""a couple of months"" after undergoing knee surgery."
 Bijan Robinson,RB,Out,Knee,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Bijan Robinson as Out.
 Amon-Ra St. Brown,WR,Questionable,Ribs,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Amon-Ra St. Brown as Questionable.
 CeeDee Lamb,WR,Questionable,Shoulder,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists CeeDee Lamb as Questionable.
 Drake London,WR,Out,Concussion,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Drake London as Out.
 A.J. Brown,WR,IR,Hamstring,2026-12-15,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists A.J. Brown as IR.
-Chase Brown,RB,Out,Ankle,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Chase Brown as Out.
 De'Von Achane,RB,IR,Knee - ACL,2026-11-11,https://bsky.app/profile/insidenflnews.bsky.social/post/3mwjcqcjimk2m,Sleeper + NFL Daily News,Status alert: De'Von Achane (knee) questionable to return
 Saquon Barkley,RB,IR,Neck,2026-12-23,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Saquon Barkley as IR.
 Garrett Wilson,WR,Questionable,Hand,2026-12-27,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Garrett Wilson as Questionable.
@@ -14,19 +13,18 @@ Drake Maye,QB,Out,Ankle,2026-12-28,https://bsky.app/profile/insidenflnews.bsky.s
 Colston Loveland,TE,Questionable,Knee - MCL,2026-12-23,https://bsky.app/profile/insidenflnews.bsky.social/post/3n3fggkjgoc2e,Sleeper + NFL Daily News,Schefter: Colston Loveland now expected to avoid being placed on IR and is considered week-to-week following second opinion on sprained MCL.
 Jeremiyah Love,RB,Questionable,Ankle,2026-12-25,https://bsky.app/profile/insidenflnews.bsky.social/post/3mzgjqzufyk2j,Sleeper + NFL Daily News,‼️ Rap: Jeremiyah Love (high-ankle sprain) to be placed on IR; will miss at least 4-5 weeks.
 Terry McLaurin,WR,IR,Knee,2026-10-30,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Terry McLaurin as IR.
-Joe Burrow,QB,Monitor,rib,2026-12-28,https://www.fantasypros.com/nfl/players/injuries.php,FantasyPros Injury Report,FantasyPros lists Joe Burrow as Monitor. Practice reports: Limit / Limit / Limit. Listed probability of playing: 100%.
 Josh Jacobs,RB,Monitor,finger,2026-12-28,https://www.fantasypros.com/nfl/players/injuries.php,FantasyPros Injury Report,FantasyPros lists Josh Jacobs as Monitor. Practice reports: Limit / Limit / Limit. Listed probability of playing: 100%.
 Davante Adams,WR,IR,Hamstring,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Davante Adams as IR.
 Jayden Daniels,QB,Questionable,Arm,2026-12-21,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Jayden Daniels as Questionable.
 Tyler Warren,TE,Questionable,Concussion,2026-12-21,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Tyler Warren as Questionable.
-Mike Evans,WR,Out,Achilles,2026-12-25,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Mike Evans as Out.
+Mike Evans,WR,Out,Achilles,2026-12-29,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Mike Evans as Out.
 DJ Moore,WR,Questionable,Knee,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists DJ Moore as Questionable.
 Christian Watson,WR,Monitor,quadricep,2026-12-28,https://www.fantasypros.com/nfl/players/injuries.php,FantasyPros Injury Report,FantasyPros lists Christian Watson as Monitor. Practice reports: Limit / Limit / Limit. Listed probability of playing: 100%.
 Jalen Hurts,QB,IR,Calf,2026-12-25,https://bsky.app/profile/insidenflnews.bsky.social/post/3n3ubcnmhws2x,Sleeper + NFL Daily News,"‼️ NFLPA, NFL launched an independent review of events surrounding Jalen Hurts’ medical diagnosis leading up to and following Eagles’ Week 5 game."
-Bucky Irving,RB,Out,Personal,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Bucky Irving as Out.
+Bucky Irving,RB,Out,Personal,2026-12-29,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Bucky Irving as Out.
 Quinshon Judkins,RB,Questionable,Concussion,2026-12-24,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Quinshon Judkins as Questionable.
 David Montgomery,RB,IR,Foot,2026-12-09,https://bsky.app/profile/insidenflnews.bsky.social/post/3n4at3hgnnc2u,Sleeper + NFL Daily News,Schefter: Texans RB David Montgomery was placed on IR due to season-ending foot injury.
-TreVeyon Henderson,RB,IR,Illness,2026-12-28,https://bsky.app/profile/insidenflnews.bsky.social/post/3n2cfoqfx5c2n,Sleeper + NFL Daily News,Patriots RB TreVeyon Henderson placed on IR; will miss at least 4 games.
+TreVeyon Henderson,RB,IR,Illness,2026-12-29,https://bsky.app/profile/insidenflnews.bsky.social/post/3n2cfoqfx5c2n,Sleeper + NFL Daily News,Patriots RB TreVeyon Henderson placed on IR; will miss at least 4 games.
 Carnell Tate,WR,Out,Ankle,2026-12-25,https://bsky.app/profile/insidenflnews.bsky.social/post/3n54xfkpl5c23,Sleeper + NFL Daily News,‼️ Titans hopeful Carnell Tate suffered low ankle sprain.
 Tucker Kraft,TE,IR,Knee - MCL,2026-12-17,https://bsky.app/profile/insidenflnews.bsky.social/post/3n4n64mt4bs2o,Sleeper + NFL Daily News,LaFleur: Tucker Kraft not believed to have suffered ACL injury.
 Jadarian Price,RB,IR,Knee - ACL,2026-12-09,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Jadarian Price as IR.
@@ -39,7 +37,7 @@ Wan'Dale Robinson,WR,IR,Ankle,2026-12-23,https://bsky.app/profile/insidenflnews.
 Michael Wilson,WR,IR,Neck,2026-11-12,https://bsky.app/profile/insidenflnews.bsky.social/post/3mzvuvud6ek2q,Sleeper + NFL Daily News,‼️ Cardinals WR Michael Wilson will miss rest of season with neck injury.
 RJ Harvey,RB,IR,Knee,2026-12-05,https://bsky.app/profile/insidenflnews.bsky.social/post/3mz767eer3s2f,Sleeper + NFL Daily News,Rap: RJ Harvey (knee) to be placed on IR; will miss at least 4 games.
 Alec Pierce,WR,IR,Heel,2026-12-22,https://bsky.app/profile/insidenflnews.bsky.social/post/3my37oy7ogc2b,Sleeper + NFL Daily News,Pelissero: Alec Pierce (heel) continues to progress but is likely still a few weeks away from game action and isn't expected to return to practice when first eligible next week.
-Jaxson Dart,QB,IR,Knee - Meniscus,2026-12-23,https://bsky.app/profile/insidenflnews.bsky.social/post/3mw7apmnjjk2y,Sleeper + NFL Daily News,Rap: Jaxson Dart's surgery will address torn meniscus and torn MCL; damage to PCL won't be addressed surgically. This recovery would result in about 6 month recovery.
+Jaxson Dart,QB,IR,Knee - Meniscus,2026-12-29,https://bsky.app/profile/insidenflnews.bsky.social/post/3mw7apmnjjk2y,Sleeper + NFL Daily News,Rap: Jaxson Dart's surgery will address torn meniscus and torn MCL; damage to PCL won't be addressed surgically. This recovery would result in about 6 month recovery.
 Jonathon Brooks,RB,IR,Abdomen,2026-12-01,https://bsky.app/profile/insidenflnews.bsky.social/post/3mw6xqg3htc26,Sleeper + NFL Daily News,Rap: Panthers RB Jonathon Brooks will miss at least six weeks after undergoing core muscle surgery.
 Kenny Gainwell,RB,IR,Shoulder,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Kenny Gainwell as IR.
 Jared Goff,QB,Monitor,Undisclosed,2026-12-28,https://www.fantasypros.com/nfl/news/629759/amon-ra-st-brown-ribs-game-time-decision-monday.php,FantasyPros News,"Amon-Ra St. Brown (ribs) game-time decision Monday Amon-Ra St. Brown (ribs) will be a game-time decision for the Detroit Lions ahead of Monday night's matchup against the New York Giants. St. Brown continues to push to take the field in Detroit's home finale Monday night despite exiting Week 15's win over the Minnesota Vikings with the rib injury, as the wideout would provide quarterback Jared Gof"
@@ -48,28 +46,28 @@ Jayden Reed,WR,IR,Neck,2026-10-10,https://api.sleeper.app/v1/players/nfl?active=
 Stefon Diggs,WR,Questionable,Knee,2026-12-23,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Stefon Diggs as Questionable.
 Aaron Jones Sr.,RB,Questionable,Knee,2026-12-24,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Aaron Jones Sr. as Questionable.
 Jake Ferguson,TE,IR,Knee - MCL,2026-12-23,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Jake Ferguson as IR.
-Dalton Kincaid,TE,Day-to-day,Hip,2026-12-28,https://www.fantasypros.com/nfl/news/629718/dalton-kincaid-hip-receives-good-news-on-injury.php,FantasyPros News,Dalton Kincaid (hip) receives good news on injury Bills coach Joe Brady said the team got good news back on the injury status of Dalton Kincaid. Kincaid was further evaluated for his hip injury. He'll be day-to-day heading into Week 17.
+Dalton Kincaid,TE,Questionable,Leg,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Dalton Kincaid as Questionable.
 Jacory Croskey-Merritt,RB,Questionable,Undisclosed,2026-12-21,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Jacory Croskey-Merritt as Questionable.
 Dallas Goedert,TE,Out,Shoulder,2026-12-22,https://bsky.app/profile/insidenflnews.bsky.social/post/3n35sk3xgv22y,Sleeper + NFL Daily News,"Eagles players not listed on injury report for Week 12: Saquon Barkley (neck, illness) Dallas Goedert (shin) Quinyon Mitchell (hamstring)"
 Tyler Shough,QB,Out,Shoulder - AC Joint,2026-12-28,https://bsky.app/profile/insidenflnews.bsky.social/post/3n4lfbo5ub224,Sleeper + NFL Daily News,Spencer Rattler expected to start next week while Tyler Shough continues to deal with right shoulder injury.
 Jayden Higgins,WR,IR,Knee - ACL,2026-11-07,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Jayden Higgins as IR.
 Jalen Coker,WR,Questionable,Quadriceps,2026-12-26,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Jalen Coker as Questionable.
+Xavier Worthy,WR,Questionable,Shoulder,2026-12-29,https://www.fantasypros.com/nfl/news/629986/xavier-worthy-shoulder-not-practicing-tuesday.php,FantasyPros News,Xavier Worthy (shoulder) not practicing Tuesday Xavier Worthy will not practice on Tuesday. Worthy is dealing with a left shoulder injury. He remains off the fantasy radar.
 KC Concepcion,WR,Questionable,Knee,2026-12-24,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists KC Concepcion as Questionable.
-Malik Willis,QB,Monitor,Groin,2026-12-28,https://www.fantasypros.com/nfl/news/629772/malik-willis-groincore-out-remainder-2026.php,FantasyPros News,Malik Willis (groin/core) out for the remainder of 2026 Malik Willis (groin/core) is set to undergo surgery to repair a core injury and is out for the remainder of the 2026 season. Willis was reportedly under evaluation as to whether or not he would finish out the season given his need for surgery at some point. With the Dolphins having lost to the Chargers and essentially securing them the No.1 o
+Malik Willis,QB,IR,Abdomen,2026-12-29,https://bsky.app/profile/insidenflnews.bsky.social/post/3n5r4zxapws2q,Sleeper + NFL Daily News,Rap: Malik Willis will officially undergo season-ending core muscle surgery.
 Chris Rodriguez Jr.,RB,Questionable,Neck,2026-12-23,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Chris Rodriguez Jr. as Questionable.
 Woody Marks,RB,Questionable,Ankle,2026-12-26,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Woody Marks as Questionable.
 Tyjae Spears,RB,IR,Knee,2026-11-21,https://bsky.app/profile/insidenflnews.bsky.social/post/3n2tqqg6les25,Sleeper + NFL Daily News,Tyjae Spears (knee) placed on IR; will miss at least 4 games.
 Zach Charbonnet,RB,Out,Concussion,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Zach Charbonnet as Out.
-Deebo Samuel Sr.,WR,Out,Shoulder,2026-12-25,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Deebo Samuel Sr. as Out.
+Deebo Samuel Sr.,WR,Out,Shoulder,2026-12-29,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Deebo Samuel Sr. as Out.
 Dylan Sampson,RB,Out,Undisclosed,2026-12-18,https://www.fantasypros.com/nfl/news/627510/quinshon-judkins-concussion-not-practicing-friday.php,FantasyPros News,"Quinshon Judkins (concussion) not practicing Friday Quinshon Judkins (concussion) is not practicing Friday for the Cleveland Browns according to Mary Kay Cabot. Judkins remains in concussion protocol, leaving his status for Sunday's contest in doubt. Raheim Sanders and Dylan Sampson would once again carry the backfield duties for head coach Todd Monken if Judkins is ultimately ruled out."
-Isiah Pacheco,RB,Questionable,Ankle,2026-12-26,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Isiah Pacheco as Questionable.
-Denzel Boston,WR,Questionable,Abdomen,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Denzel Boston as Questionable.
-De'Zhaun Stribling,WR,IR,Ankle,2026-12-23,https://bsky.app/profile/insidenflnews.bsky.social/post/3mvft77ckbc2p,Sleeper + NFL Daily News,"Rap: De'Zhaun Stribling will miss ""at least"" 1 month with deltoid sprain in ankle. Surgery not currently planned but still possible."
+Isiah Pacheco,RB,Out,Ankle,2026-12-29,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Isiah Pacheco as Out.
+Denzel Boston,WR,Questionable,Abdomen,2026-12-29,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Denzel Boston as Questionable.
+De'Zhaun Stribling,WR,IR,Ankle,2026-12-29,https://bsky.app/profile/insidenflnews.bsky.social/post/3mvft77ckbc2p,Sleeper + NFL Daily News,"Rap: De'Zhaun Stribling will miss ""at least"" 1 month with deltoid sprain in ankle. Surgery not currently planned but still possible."
 Brian Robinson Jr.,RB,IR,Hamstring,2026-12-18,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Brian Robinson Jr. as IR.
 Omar Cooper Jr.,WR,Out,Ankle,2026-12-08,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Omar Cooper Jr. as Out.
 Tre' Harris,WR,Out,Back,2026-12-25,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Tre' Harris as Out.
-Travis Hunter,WR,Out,Thumb,2026-12-28,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Travis Hunter as Out.
-Jalen Nailor,WR,Questionable,Knee,2026-12-18,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Jalen Nailor as Questionable.
+Travis Hunter,WR,Out,Thumb,2026-12-29,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Travis Hunter as Out.
 T.J. Hockenson,TE,Questionable,Chest,2026-12-22,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists T.J. Hockenson as Questionable.
 Dontayvion Wicks,WR,IR,Ankle,2026-11-21,https://bsky.app/profile/insidenflnews.bsky.social/post/3n2typ43ak22c,Sleeper + NFL Daily News,"Dontayvion Wicks (ankle, foot) placed on IR; will miss at least 4 games."
 Malik Washington,WR,IR,Knee - ACL,2026-12-01,https://api.sleeper.app/v1/players/nfl?active=true,Sleeper,Sleeper lists Malik Washington as IR.
